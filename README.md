@@ -1,6 +1,20 @@
 # STEP
 
-# STEP
+## Date: 12-09-2026
+
+**Today's Work:**
+- Completed Week 6 practice problems.
+- Organized the Week 6 programs under `basic/practice_problems`.
+- Committed and pushed the Week 6 practice problems to `feature/week_6`.
+
+**Next Session Plan:**
+- Complete the Week 6 assignment problems when instructions are provided.
+- Continue with the next week's coding problems.
+
+**Issues Faced:**
+- None
+
+---
 
 ## Date: 04-09-2026
 
